@@ -43,11 +43,11 @@ Making tax digital for UK businesses and individuals. TaxCorn covers **VAT, Self
 ### 🌍 [VipRemota](https://vipremota.com) &nbsp;·&nbsp; Verified Remote Jobs for Nigerians
 A job platform that filters out scams and location-restricted listings, so job seekers only see roles they can actually apply for.
 
-- AI interview preparation
-- LinkedIn and Upwork profile optimisation
-- 30-day content calendar for personal branding
+- Verifies jobs and filters out scams and location-restricted roles
+- AI tools for interview preparation and profile optimisation
+- 100+ registered users and 30+ active subscribers
 
-`Node.js` `React` `PostgreSQL` `JWT`
+`Node.js` `Express.js` `React` `PostgreSQL` `JWT`
 
 ---
 
