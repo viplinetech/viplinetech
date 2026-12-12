@@ -25,8 +25,8 @@ I turn business ideas into live products. From the database to the interface, I 
 I work with **founders, SaaS teams and business owners** who need software that does more than look good: it has to **earn trust, save time and convert visitors into customers.**
 
 I also work as an AI evaluator and prompt engineer, reviewing AI responses and AI-generated code for accuracy and security.
----
 
+---
 ## 🚀 Featured work
 
 ### 🧾 [TaxCorn](https://taxcorn.co.uk) &nbsp;·&nbsp; UK Tax Filing SaaS
