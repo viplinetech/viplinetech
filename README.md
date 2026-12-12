@@ -1,7 +1,7 @@
 <h1 align="center">Ifeanyi Ofor</h1>
 
 <p align="center">
-  <b>Full-stack developer and founder</b><br/>
+  <b>Full-Stack Software Engineer | AI Evaluator & Prompt Engineer | Founder</b><br/>
   I build secure SaaS platforms, high-converting websites and AI-powered products.
 </p>
 
