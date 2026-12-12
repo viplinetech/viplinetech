@@ -50,7 +50,7 @@ A job platform that filters out scams and location-restricted listings, so job s
 
 ---
 
-### 🏡 [Oku Lands & Properties](https://okulandsandproperties.com) &nbsp;·&nbsp; Real Estate Platform
+### 🏡 [Oku Lands & Properties](https://okulandsproperties.com) &nbsp;·&nbsp; Real Estate Platform
 A complete platform built for a real estate client to sell land and property and to manage a network of realtors.
 
 - Realtor dashboard with personal referral links
