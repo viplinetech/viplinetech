@@ -30,8 +30,8 @@ I'm a full-stack developer who takes products from first idea to live, paying us
 
 | Project | What it is | Link |
 | --- | --- | --- |
-| **VipRemota** | Verified dollar-paying remote jobs for Nigerians | [Visit](https://viplinetech.com/me) |
-| **TaxCorn** | UK tax filing platform, now in HMRC's final approval stage | [Visit](https://viplinetech.com/me) |
+| **VipRemota** | Verified dollar-paying remote jobs for Nigerians | [Visit](https://vipremota.com) |
+| **TaxCorn** | UK tax filing platform, now in HMRC's final approval stage | [Visit](https://taxcorn.co.uk) |
 | **Portfolio** | Websites, SaaS products and apps I have built | [View](https://viplinetech.com/me) |
 
 > Replace each link above with the project's own URL when you have it.
