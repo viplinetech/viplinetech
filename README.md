@@ -9,7 +9,7 @@
   <a href="https://viplinetech.com/me"><img src="https://img.shields.io/badge/Portfolio-viplinetech.com%2Fme-0A66C2?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/ifeanyiofor"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/ifeanyibuilds"><img src="https://img.shields.io/badge/X-@ifeanyibuilds-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="mailto:viplinetech@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:ifeanyiofor@viplinetech.com"><img src="https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
@@ -111,7 +111,7 @@ Where I build websites, web apps and AI-powered software for businesses.
 Have an idea, a product to launch, or a website that needs to start bringing in customers? I'd love to hear about it.
 
 <p align="center">
-  <a href="mailto:ifeanyi@viplinetech.com"><b>📧 ifeanyi@viplinetech.com</b></a> &nbsp;·&nbsp;
+  <a href="mailto:ifeanyiofor@viplinetech.com"><b>📧 ifeanyiofor@viplinetech.com</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/ifeanyiofor"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://x.com/ifeanyibuilds"><b>🐦 @ifeanyibuilds</b></a>
 </p>
