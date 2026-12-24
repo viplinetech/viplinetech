@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Ifeanyi Ofor 👋</h1>
 
-<h3 align="center">Full-Stack Developer · Building Web, Mobile &amp; SaaS Products</h3>
+<h3 align="center">Full-Stack Developer · AI Prompt Engineer &amp; Evaluator</h3>
 
 <p align="center">
-  I build complete web, SaaS and mobile products from idea to production.<br/>
+  I build web, SaaS and mobile products, and I engineer and evaluate prompts for AI systems.<br/>
   Founder of <b>VipRemota</b> · Co-owner of <b>TaxCorn</b> · Founder of <b>ViplineTech</b>
 </p>
 
@@ -17,30 +17,27 @@
 
 ## 🧑‍💻 About Me
 
-I'm a full-stack developer who takes products from first idea to live, paying users. I work across web, mobile and SaaS, and I care about shipping software that is fast, secure and easy to maintain.
+I'm a full-stack developer and AI prompt engineer and evaluator. I take products from first idea to live, paying users across web, mobile and SaaS, and I care about shipping software that is fast, secure and easy to maintain. I also design, test and evaluate prompts and model outputs for quality, accuracy and safety.
 
 - 🚀 Shipped and scaled **VipRemota**, a platform for verified dollar-paying remote jobs for Nigerians
 - 🧾 Co-own **TaxCorn**, a UK tax filing platform, now in HMRC's final approval stage
 - 🌍 Take on select client projects across the US, UK and beyond
+- 🧠 Work as an **AI prompt engineer and evaluator**, designing prompts and assessing model responses
 - 🏢 Run **ViplineTech**, my product and software studio
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Link |
-| --- | --- | --- |
-| **VipRemota** | Verified dollar-paying remote jobs for Nigerians | [Visit](https://vipremota.com) |
-| **TaxCorn** | UK tax filing platform, now in HMRC's final approval stage | [Visit](https://taxcorn.co.uk) |
-| **Portfolio** | Websites, SaaS products and apps I have built | [View](https://viplinetech.com/me) |
-
-> Replace each link above with the project's own URL when you have it.
+| Project | What it is |
+| --- | --- |
+| **VipRemota** | Verified dollar-paying remote jobs for Nigerians |
+| **TaxCorn** | UK tax filing platform, now in HMRC's final approval stage |
+| **ViplineTech** | Websites, SaaS products and apps I have built, at [viplinetech.com/me](https://viplinetech.com/me) |
 
 ---
 
 ## 🛠️ Tech Stack
-
-> Edit this list to match what you actually use day to day.
 
 **Frontend**
 
@@ -54,6 +51,7 @@ I'm a full-stack developer who takes products from first idea to live, paying us
 
 **Backend and Database**
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -78,6 +76,7 @@ I'm a full-stack developer who takes products from first idea to live, paying us
 - 📱 **Mobile apps** for iOS and Android
 - ⚙️ **Dashboards, APIs and integrations**
 - 🔒 **Secure, scalable deployments** on modern infrastructure
+- 🧠 **Prompt engineering and AI evaluation** to improve model quality and reliability
 
 ---
 
