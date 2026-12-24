@@ -83,11 +83,9 @@ I'm a full-stack developer who takes products from first idea to live, paying us
 
 ## 📊 GitHub Stats
 
-> Replace `YOUR_GITHUB_USERNAME` with your GitHub username in both links below.
-
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=default" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=default" alt="Top languages"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=viplinetech&show_icons=true&hide_border=true&theme=default" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viplinetech&layout=compact&hide_border=true&theme=default" alt="Top languages"/>
 </p>
 
 ---
