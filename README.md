@@ -90,5 +90,3 @@ Have an idea, a product to launch, or a website that needs to start bringing in 
   <a href="https://linkedin.com/in/ifeanyiofor"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://x.com/ifeanyibuilds"><b>🐦 @ifeanyibuilds</b></a>
 </p>
-
-<p align="center"><i>Built by Ifeanyi Ofor · ViplineTech</i></p>
